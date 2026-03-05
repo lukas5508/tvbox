@@ -1,0 +1,29 @@
+# 央视官方直播（网页源，稳定可播）
+ 央视一台,CCTV-1,https://tv.cctv.com/live/cctv1/
+ 央视二台,CCTV-2,https://tv.cctv.com/live/cctv2/
+ 央视三台,CCTV-3,https://tv.cctv.com/live/cctv3/
+ 央视四台,CCTV-4,https://tv.cctv.com/live/cctv4/
+ 央视五台,CCTV-5,https://tv.cctv.com/live/cctv5/
+ 央视六台,CCTV-6,https://tv.cctv.com/live/cctv6/
+ 央视七台,CCTV-7,https://tv.cctv.com/live/cctv7/
+ 央视八台,CCTV-8,https://tv.cctv.com/live/cctv8/
+ 央视十三台,CCTV-13,https://tv.cctv.com/live/cctv13/
+ 央视十六台,CCTV-16,https://tv.cctv.com/live/cctv16/
+ # 各省卫视官方源
+ 湖南卫视,https://www.mgtv.com/live/
+ 东方卫视,https://live.kankanews.com/
+ 北京卫视,https://www.brtn.cn/live/
+ 浙江卫视,https://www.cztv.com/live/
+ 江苏卫视,https://www.jstv.com/live/
+ 山东卫视,https://v.iqilu.com/live/
+ 安徽卫视,https://www.ahtv.cn/live/
+ 湖北卫视,https://m.hbtv.com.cn/live/
+ 重庆卫视,https://www.cbg.cn/live/
+ 四川卫视,https://www.sctv.com/live/
+ 河南卫视,https://www.hntv.tv/live/
+ 广东卫视,https://www.gdtv.cn/live/
+ 深圳卫视,https://www.sztv.com.cn/live/
+ # 港澳台合规公开源（内地部分可播，以实际访问为准）
+ 香港电台31,RTHK31,https://www.rthk.hk/tv
+ 澳门电视台,TDM,https://www.tdm.com.mo/live/
+ 凤凰卫视中文台,https://www.ifeng.com/live/
